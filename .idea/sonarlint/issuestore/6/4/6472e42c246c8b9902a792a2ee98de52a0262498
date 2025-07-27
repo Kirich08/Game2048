@@ -1,0 +1,22 @@
+
+ 	java:S127Ó"XRefactor the code in order to not assign to this loop counter from within the loop body.(ÜÂ‘¡øÿÿÿÿ8‰À¶€2J$fc7b3c0c-e91f-424a-bc67-490e6fc07b02
+]
+java:S1220""Move this file to a named package.8üÃÀ¶€2J$cfe2fd96-0d53-4060-99d1-dc4380e62bd8
+“
+java:S1149"PReplace the synchronized class "Stack" by an unsynchronized one such as "Deque".(†¼É8§‰À¶€2J$1fcb6f6c-81b5-4572-9cc7-09cc1fe813bc
+“
+java:S1149"PReplace the synchronized class "Stack" by an unsynchronized one such as "Deque".(ƒ¤÷¬8§‰À¶€2J$bda8f04a-3ac2-4415-a525-5d7d2530073e
+
+java:S1612"7Replace this lambda with method reference 'this::left'.(¿Ğøÿÿÿÿ8­×İÚ2J$dbde94f4-1630-4153-bda6-428b8be50314
+€
+java:S1612"8Replace this lambda with method reference 'this::right'.(–İ¡úÿÿÿÿ8®×İÚ2J$19c1e1eb-fe16-4372-a347-1917cf2fa22f
+x
+java:S1612"5Replace this lambda with method reference 'this::up'.(Å—»Ê8¯×İÚ2J$9b9914c8-74fa-4fd8-bc6a-aa912841cc78
+
+java:S1612"7Replace this lambda with method reference 'this::down'.(Í˜áäşÿÿÿÿ8¯×İÚ2J$2c244bec-00b4-4a84-a839-417af25279dd
+q
+java:S2140Y")Use "java.util.Random.nextInt()" instead.(°‰Êûÿÿÿÿ8¬‰À¶€2J$327191a0-ce8f-40ab-b4ff-7c4864681c7a
+ª
+java:S2178â"fCorrect this "|" to "||" and extract the right operand to a variable if it should always be evaluated.(¸˜ ÷8À×İÚ2J$2d178b24-f456-492e-95a4-4e246dd3160a
+ª
+java:S2178ó"fCorrect this "|" to "||" and extract the right operand to a variable if it should always be evaluated.(¸˜ ÷8Á×İÚ2J$a8a9182f-8659-4fe9-8df5-a6cfe9e59b1a
